@@ -143,7 +143,7 @@ export default function Screen() {
             </View>
           )
         ) : plans ? (
-          <View>
+          <View style={styles.plans}>
             {orderBy(plans, 'price').map((item) => (
               <Pressable
                 key={item.id}
@@ -348,11 +348,18 @@ const styles = StyleSheet.create((theme, runtime) => ({
   plan: (selected: boolean) => ({
     alignItems: 'center',
     backgroundColor: selected ? theme.colors.accent.accent : undefined,
+    borderCurve: 'continuous',
+    borderRadius: iPad ? theme.radius[4] : undefined,
+    flex: iPad ? 1 : undefined,
     flexDirection: 'row',
     gap: theme.space[4],
     justifyContent: 'center',
     padding: theme.space[4],
   }),
+  plans: {
+    flexDirection: iPad ? 'row' : 'column',
+    paddingHorizontal: iPad ? theme.space[4] : undefined,
+  },
   row: {
     flexDirection: 'row',
     gap: theme.space[4],
