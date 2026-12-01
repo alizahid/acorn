@@ -25,12 +25,12 @@
     "@biomejs/biome": "2.6.9",
     "@types/node": "^26.6.11",
     "husky": "^9.1.7",
-    "knip": "^6.48.0",
-    "lint-staged": "^17.6.2",
+    "knip": "^6.49.0",
+    "lint-staged": "^17.6.3",
     "rimraf": "^6.1.4",
     "turbo": "2.11.13",
     "typescript": "^6.0.3",
-    "ultracite": "8.3.1"
+    "ultracite": "8.3.2"
   },
   "packageManager": "bun@1.4.3",
   "patchedDependencies": {
