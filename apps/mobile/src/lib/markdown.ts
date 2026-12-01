@@ -7,6 +7,11 @@ const videoRegex = /\/link\/[^/]+\/video\/(?<id>[^/]+)/u
 const mediaRegex =
   /!\[(?<alt>[^\]]*)\]\((?<target>[^\s)]+)(?:\s+"(?<caption>(?:[^"\\]|\\.)*)")?\)/gu
 const imageSlotRegex = /\uE000(?<index>\d+)\uE000/gu
+// A hard line break (two spaces / backslash + newline) next to an image keeps it
+// in the same paragraph as the text, and jet-markdown only renders an image as a
+// block when it's alone in its paragraph. Reddit's editor writes `![gif](\u2026)  \ntext`.
+const imageHardBreakRegex =
+  /(?<image>\uE000\d+\uE000)[ \t]*(?: {2}|\\)\n|(?: {2}|\\)\n(?=\uE000\d+\uE000)/gu
 const enrichedSpoilerRegex = /\|\|(?<content>.*?)\|\|/gu
 const giphyRegex =
   /!\[(?<alt>(?:[^\]\\]|\\.)*)\]\(giphy\|(?<id>[a-zA-Z0-9]+)(?:\|(?<type>[a-zA-Z0-9]+))?\)/gu
@@ -55,6 +60,7 @@ export function transformMarkdown(markdown: string | null) {
       (name) =>
         `[${name}](https://www.reddit.com/${name.startsWith('/') ? name.slice(1) : name})`,
     )
+    .replace(imageHardBreakRegex, (_, image?: string) => `${image ?? ''}\n\n`)
     .replace(imageSlotRegex, (_, index: string) => images[Number(index)] ?? '')
     .trim()
 }

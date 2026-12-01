@@ -4,6 +4,7 @@
 
 - added: for you, following, latest, news feeds
 - added: text to speech
+- fixed: inline GIFs
 - fixed: r/all
 
 ## Build 97

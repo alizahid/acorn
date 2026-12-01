@@ -17,7 +17,10 @@ export const changelog: Changelog = [
       'New feeds added: for you, following, latest, news',
     ],
     build: 98,
-    fixed: ['r/all should work again'],
+    fixed: [
+      'r/all should work again',
+      "Some inline GIFs that weren't loading should now working properly",
+    ],
   },
   {
     added: ['FAQ, terms, and privacy links added'],
