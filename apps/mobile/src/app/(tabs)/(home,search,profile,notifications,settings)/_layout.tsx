@@ -337,6 +337,15 @@ function StackLayout({ children }: PropsWithChildren) {
           title: t('new.title'),
         }}
       />
+
+      <Stack.Screen
+        name="about"
+        options={{
+          contentStyle: styles.full,
+          presentation: iPad ? 'formSheet' : 'modal',
+          title: t('about.title'),
+        }}
+      />
     </Stack>
   )
 }

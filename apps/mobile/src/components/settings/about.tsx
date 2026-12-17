@@ -1,4 +1,5 @@
-import { View } from 'react-native'
+import { type ImageStyle } from 'expo-image'
+import { type StyleProp, View, type ViewStyle } from 'react-native'
 import { StyleSheet } from 'react-native-unistyles'
 import { useTranslations } from 'use-intl'
 
@@ -8,7 +9,12 @@ import { useLink } from '~/hooks/link'
 import { Button } from '../common/button'
 import { Icon } from '../common/icon'
 
-export function AboutCard() {
+type Props = {
+  logoStyle?: StyleProp<ImageStyle>
+  style?: StyleProp<ViewStyle>
+}
+
+export function AboutCard({ logoStyle, style }: Props) {
   const t = useTranslations('screen.settings.about')
 
   const { handleLink } = useLink()
@@ -41,8 +47,8 @@ export function AboutCard() {
   ]
 
   return (
-    <View style={styles.main}>
-      <Logo />
+    <View style={[styles.main, style]}>
+      <Logo style={logoStyle} />
 
       <View style={styles.footer}>
         {links.map((link) => (

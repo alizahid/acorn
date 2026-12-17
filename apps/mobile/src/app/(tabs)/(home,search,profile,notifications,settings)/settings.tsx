@@ -51,6 +51,17 @@ export default function Screen() {
 
         <Menu.Button
           arrow
+          icon={<Icon name="info" />}
+          label={t('about')}
+          onPress={() => {
+            router.navigate({
+              pathname: '/about',
+            })
+          }}
+        />
+
+        <Menu.Button
+          arrow
           icon={<Icon name="newspaper-clipping" />}
           label={t('new')}
           onPress={() => {

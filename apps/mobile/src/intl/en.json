@@ -503,6 +503,18 @@
     }
   },
   "screen": {
+    "about": {
+      "copy": {
+        "1": "After Apollo shut down, I stopped using Reddit for a while. Until I realized I can build my own successor to Apollo. And Acorn was born.",
+        "2": "Acorn is a very actively developed app. Since I started building it back in July 2024, I've averaged 2.5 commits a day and over 3 releases a month.",
+        "3": "Over that time, I've built tons of features people asked for, fixed innumerable bugs, polished the app, and fought Reddit's API.",
+        "4": "At the time of writing, I have closed 136 issues on GitHub, 336 bug reports and 305 suggestions on Discord.",
+        "5": "I built my own gallery, video, and markdown libraries to bring you a fantastic experience.",
+        "6": "However, despite all my effort, Reddit's API is constantly changing and it's an uphill battle. If you run into an issue, please reach out on Discord and I'll try to fix it as soon as possible.",
+        "7": "I hope you enjoy Acorn and all the love and effort I put into it."
+      },
+      "title": "About Acorn"
+    },
     "auth": {
       "signIn": {
         "cancel": "Cancel",
