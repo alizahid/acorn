@@ -22,19 +22,18 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
-    "@types/node": "^26.6.11",
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
-    "knip": "^6.49.0",
-    "lint-staged": "^17.6.3",
-    "rimraf": "^6.1.4",
-    "turbo": "2.11.13",
+    "knip": "^6.56.2",
+    "lint-staged": "^17.7.0",
+    "rimraf": "^6.1.5",
+    "turbo": "2.11.17",
     "typescript": "^6.0.3",
     "ultracite": "8.3.2"
   },
   "packageManager": "bun@1.4.3",
   "patchedDependencies": {
-    "ffmpeg-kit-react-native@6.0.2": "patches/ffmpeg-kit-react-native@6.0.2.patch",
-    "react-native-nano-icons@1.0.1": "patches/react-native-nano-icons@1.0.1.patch"
+    "ffmpeg-kit-react-native@6.0.2": "patches/ffmpeg-kit-react-native@6.0.2.patch"
   }
 }

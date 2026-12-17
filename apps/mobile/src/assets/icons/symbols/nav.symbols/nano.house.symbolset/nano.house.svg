@@ -24,25 +24,25 @@
     <path id="Capline-S" d="M18,76 l800,0" />
     <path id="H-reference" d="M85,145.755 L87.685,145.755 L113.369,79.287 L114.052002,79.287 L114.052002,76 L112.148,76 L85,145.755 Z M95.693,121.536 L130.996,121.536 L130.263,119.313 L96.474,119.313 L95.693,121.536 Z M139.14999,145.755 L141.787,145.755 L114.638,76 L113.466,76 L113.466,79.287 L139.14999,145.755 Z" stroke="none" />
     <path id="Baseline-S" d="M18,146 l800,0" />
-    <path id="left-margin-Ultralight-S" d="M231.4,56 l0,110" />
-    <path id="right-margin-Ultralight-S" d="M298.6,56 l0,110" />
-    <path id="left-margin-Regular-S" d="M431.4,56 l0,110" />
-    <path id="right-margin-Regular-S" d="M498.6,56 l0,110" />
-    <path id="left-margin-Black-S" d="M631.4,56 l0,110" />
-    <path id="right-margin-Black-S" d="M698.6,56 l0,110" />
+    <path id="left-margin-Ultralight-S" d="M215.326,56 l0,110" />
+    <path id="right-margin-Ultralight-S" d="M314.674,56 l0,110" />
+    <path id="left-margin-Regular-S" d="M415.326,56 l0,110" />
+    <path id="right-margin-Regular-S" d="M514.674,56 l0,110" />
+    <path id="left-margin-Black-S" d="M615.326,56 l0,110" />
+    <path id="right-margin-Black-S" d="M714.674,56 l0,110" />
     <path id="Capline-M" d="M18,276 l800,0" />
     <path id="Baseline-M" d="M18,346 l800,0" />
     <path id="Capline-L" d="M18,476 l800,0" />
     <path id="Baseline-L" d="M18,546 l800,0" />
   </g>
   <g id="Symbols">
-    <g id="Ultralight-S" transform="matrix(0.35,0,0,0.35,220.201,67.601)">
+    <g id="Ultralight-S" transform="matrix(0.388,0,0,0.388,215.326,61.326)">
       <path class="monochrome-0 multicolor-0:custom" d="M219.31,108.68 L139.31,28.68 A16 16 0 0 0 116.69,28.68 L36.69,108.68 A15.87 15.87 0 0 0 32,120 L32,216 A8 8 0 0 0 40,224 L104,224 A8 8 0 0 0 112,216 L112,160 L144,160 L144,216 A8 8 0 0 0 152,224 L216,224 A8 8 0 0 0 224,216 L224,120 A15.87 15.87 0 0 0 219.31,108.68 Z M208,208 L160,208 L160,152 A8 8 0 0 0 152,144 L104,144 A8 8 0 0 0 96,152 L96,208 L48,208 L48,120 L128,40 L208,120 Z"/>
     </g>
-    <g id="Regular-S" transform="matrix(0.35,0,0,0.35,420.201,67.601)">
+    <g id="Regular-S" transform="matrix(0.388,0,0,0.388,415.326,61.326)">
       <path class="monochrome-0 multicolor-0:custom" d="M219.31,108.68 L139.31,28.68 A16 16 0 0 0 116.69,28.68 L36.69,108.68 A15.87 15.87 0 0 0 32,120 L32,216 A8 8 0 0 0 40,224 L104,224 A8 8 0 0 0 112,216 L112,160 L144,160 L144,216 A8 8 0 0 0 152,224 L216,224 A8 8 0 0 0 224,216 L224,120 A15.87 15.87 0 0 0 219.31,108.68 Z M208,208 L160,208 L160,152 A8 8 0 0 0 152,144 L104,144 A8 8 0 0 0 96,152 L96,208 L48,208 L48,120 L128,40 L208,120 Z"/>
     </g>
-    <g id="Black-S" transform="matrix(0.35,0,0,0.35,620.201,67.601)">
+    <g id="Black-S" transform="matrix(0.388,0,0,0.388,615.326,61.326)">
       <path class="monochrome-0 multicolor-0:custom" d="M219.31,108.68 L139.31,28.68 A16 16 0 0 0 116.69,28.68 L36.69,108.68 A15.87 15.87 0 0 0 32,120 L32,216 A8 8 0 0 0 40,224 L104,224 A8 8 0 0 0 112,216 L112,160 L144,160 L144,216 A8 8 0 0 0 152,224 L216,224 A8 8 0 0 0 224,216 L224,120 A15.87 15.87 0 0 0 219.31,108.68 Z M208,208 L160,208 L160,152 A8 8 0 0 0 152,144 L104,144 A8 8 0 0 0 96,152 L96,208 L48,208 L48,120 L128,40 L208,120 Z"/>
     </g>
   </g>

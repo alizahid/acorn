@@ -3,11 +3,7 @@ import { type enums } from '@acorn/reddit'
 export type SortType = 'feed' | 'community' | 'user' | 'comment' | 'search'
 
 export type PostSort =
-  | FeedSort
-  | CommunityFeedSort
-  | UserFeedSort
-  | CommentSort
-  | SearchSort
+  FeedSort | CommunityFeedSort | UserFeedSort | CommentSort | SearchSort
 
 // feed
 
