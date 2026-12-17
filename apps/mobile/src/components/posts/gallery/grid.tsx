@@ -151,6 +151,12 @@ export function ImageGrid({
         actions={actions}
         images={images}
         onDismiss={onDismiss}
+        onIndexChange={(payload) => {
+          list.current?.scrollToIndex({
+            animated: false,
+            index: payload.index,
+          })
+        }}
         onShow={() => {
           unlockOrientation()
         }}
