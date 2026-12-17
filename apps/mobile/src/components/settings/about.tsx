@@ -3,7 +3,6 @@ import { StyleSheet } from 'react-native-unistyles'
 import { useTranslations } from 'use-intl'
 
 import { Logo } from '~/components/common/logo'
-import { Text } from '~/components/common/text'
 import { useLink } from '~/hooks/link'
 
 import { Button } from '../common/button'
@@ -43,17 +42,7 @@ export function AboutCard() {
 
   return (
     <View style={styles.main}>
-      <View style={styles.content}>
-        <Logo />
-
-        <Text mt="4" size="8" style={styles.title} weight="bold">
-          {t('header.title')}
-        </Text>
-
-        <Text highContrast={false} mt="2" size="2" weight="medium">
-          {t('header.description')}
-        </Text>
-      </View>
+      <Logo />
 
       <View style={styles.footer}>
         {links.map((link) => (

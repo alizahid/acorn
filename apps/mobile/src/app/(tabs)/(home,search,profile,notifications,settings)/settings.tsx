@@ -220,8 +220,8 @@ export default function Screen() {
 const styles = StyleSheet.create((theme) => ({
   content: {
     gap: theme.space[8],
-    paddingBottom: theme.space[4],
-    paddingTop: theme.space[9],
+    paddingTop: theme.space[8],
+    paddingVertical: theme.space[4],
   },
   logo: {
     height: theme.space[5],
