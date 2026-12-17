@@ -1,3 +1,4 @@
+import * as StoreReview from 'expo-store-review'
 import { View } from 'react-native'
 import { ScrollView } from 'react-native-gesture-handler'
 import { useMMKVNumber } from 'react-native-mmkv'
@@ -98,6 +99,8 @@ export function Changelog({ show = false }: Props) {
           accessibilityLabel={t('close')}
           onPress={() => {
             setLastSeen(acornBuild)
+
+            StoreReview.requestReview()
           }}
           style={styles.close}
         >

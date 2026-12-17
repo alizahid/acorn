@@ -1,4 +1,5 @@
 import { useRouter } from 'expo-router'
+import * as StoreReview from 'expo-store-review'
 import * as WebBrowser from 'expo-web-browser'
 import { Alert, Linking } from 'react-native'
 import { ScrollView } from 'react-native-gesture-handler'
@@ -56,6 +57,15 @@ export default function Screen() {
             router.navigate({
               pathname: '/new',
             })
+          }}
+        />
+
+        <Menu.Button
+          arrow
+          icon={<Icon name="star" />}
+          label={t('rate')}
+          onPress={() => {
+            StoreReview.requestReview()
           }}
         />
 
