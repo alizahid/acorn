@@ -5,12 +5,17 @@ export type Changelog = Array<
     [key in ChangelogType]?: Array<string>
   } & {
     build: number
+    major?: boolean
     thanks?: Array<string>
     version?: string
   }
 >
 
 export const changelog: Changelog = [
+  {
+    build: 99,
+    fixed: ['Text posts should show up again'],
+  },
   {
     added: [
       'You can *read aloud* the text contents of posts and comments from the menu',

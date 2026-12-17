@@ -31,7 +31,9 @@ export function Changelog({ show = false }: Props) {
   const items = changelog.filter((item) =>
     show
       ? true
-      : item.build > (lastSeen ?? acornBuild - 1) && item.build <= acornBuild,
+      : item.major &&
+        item.build > (lastSeen ?? acornBuild - 1) &&
+        item.build <= acornBuild,
   )
 
   if (items.length === 0) {

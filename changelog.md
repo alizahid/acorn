@@ -1,5 +1,10 @@
 # Changelog
 
+## Upcoming
+
+- fixed: missing text posts
+- fixed: iPhone Duo layout issues
+
 ## Build 98
 
 - added: for you, following, latest, news feeds
