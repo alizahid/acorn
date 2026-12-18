@@ -7,15 +7,19 @@ export async function verifyPurchase(purchase: Purchase) {
     return false
   }
 
-  const { iapkit } = await verifyPurchaseWithProvider({
-    iapkit: {
-      apiKey: process.env.EXPO_PUBLIC_OPENIAP_KEY,
-      apple: {
-        jws: purchase.purchaseToken,
+  try {
+    const { iapkit } = await verifyPurchaseWithProvider({
+      iapkit: {
+        apiKey: process.env.EXPO_PUBLIC_OPENIAP_KEY,
+        apple: {
+          jws: purchase.purchaseToken,
+        },
       },
-    },
-    provider: 'iapkit',
-  })
+      provider: 'iapkit',
+    })
 
-  return Boolean(iapkit?.isValid && iapkit.productId === purchase.productId)
+    return Boolean(iapkit?.isValid && iapkit.productId === purchase.productId)
+  } catch {
+    return false
+  }
 }
