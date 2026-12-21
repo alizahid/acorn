@@ -46,9 +46,9 @@
     },
     "landing": {
       "action": {
+        "appStore": "App Store",
         "coffee": "Buy Me a Coffee",
-        "discord": "Discord",
-        "testFlight": "TestFlight"
+        "discord": "Discord"
       },
       "footer": {
         "copyright": "© {year, date, ::yyyy} Ali Zahid",

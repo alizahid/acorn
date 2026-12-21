@@ -5,7 +5,7 @@
 Reddit for mobile
 
 - [Website](https://acorn.blue/)
-- [TestFlight](https://testflight.apple.com/join/uKWP3MFB)
+- [App Store](https://apps.apple.com/us/app/acorn-for-reddit/id6642670049)
 
 ## Developing
 

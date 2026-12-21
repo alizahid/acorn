@@ -1,7 +1,7 @@
 import {
+  AppStoreLogoIcon,
   CoffeeIcon,
   DiscordLogoIcon,
-  FanIcon,
 } from '@phosphor-icons/react/dist/ssr'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -15,9 +15,9 @@ export default function Page() {
 
   const actions = [
     {
-      href: 'https://testflight.apple.com/join/uKWP3MFB',
-      icon: <FanIcon className="size-6" weight="fill" />,
-      key: 'testFlight',
+      href: 'https://apps.apple.com/us/app/acorn-for-reddit/id6642670049',
+      icon: <AppStoreLogoIcon className="size-6" weight="fill" />,
+      key: 'appStore',
     },
     {
       href: 'https://discord.gg/sWzw5GU5RV',
