@@ -5,6 +5,13 @@ const withIntl = createIntlPlugin('./src/intl/index.ts')
 const withMdx = createMdxPlugin()
 
 /** @type {import('next').NextConfig} */
-const config = {}
+const config = {
+  agentRules: false,
+  experimental: {
+    agentFeedback: false,
+    agentUpgrade: false,
+  },
+  transpilePackages: ['@acorn/db'],
+}
 
 export default withIntl(withMdx(config))

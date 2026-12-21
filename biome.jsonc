@@ -31,8 +31,7 @@
   "files": {
     "includes": [
       "!apps/mobile/src/assets/icons/phosphor",
-      "!apps/mobile/src/assets/icons/symbols",
-      "!packages/reddit"
+      "!apps/mobile/src/assets/icons/symbols"
     ]
   },
   "javascript": {
