@@ -40,9 +40,18 @@ function ids(type: (typeof CHANNELS)[number]['type']) {
 }
 
 const totals = {
-  announcement: { added: 0, seen: 0 },
-  forum: { added: 0, seen: 0 },
-  text: { added: 0, seen: 0 },
+  announcement: {
+    added: 0,
+    seen: 0,
+  },
+  forum: {
+    added: 0,
+    seen: 0,
+  },
+  text: {
+    added: 0,
+    seen: 0,
+  },
 }
 
 // runs after every batch, so a stopped run keeps everything it found
@@ -54,7 +63,11 @@ function saver(reason: keyof typeof totals): Save {
 
     // existing rows are left alone, so it is safe to run again
     const { count } = await prisma.user.createMany({
-      data: users.map(({ id, username }) => ({ id, name: username, reason })),
+      data: users.map(({ id, username }) => ({
+        id,
+        name: username,
+        reason,
+      })),
       skipDuplicates: true,
     })
 

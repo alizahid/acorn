@@ -30,11 +30,16 @@ const file = join(dir, `${name}.json`)
 // delete .cache (or the file) to fetch everything from scratch
 export const cache: Cache = await readFile(file, 'utf8')
   .then((text) => JSON.parse(text) as Cache)
-  .catch(() => ({ messages: {}, reactions: {} }))
+  .catch(() => ({
+    messages: {},
+    reactions: {},
+  }))
 
 // write then rename so stopping mid-write can't corrupt it
 export async function persist() {
-  await mkdir(dir, { recursive: true })
+  await mkdir(dir, {
+    recursive: true,
+  })
 
   await writeFile(`${file}.tmp`, JSON.stringify(cache))
   await rename(`${file}.tmp`, file)

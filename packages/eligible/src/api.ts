@@ -251,7 +251,10 @@ function toUsers(users: Array<Reactor>): Array<User> {
   return uniqBy(
     users
       .filter((user) => !user.bot)
-      .map((user) => ({ id: user.id, username: user.username })),
+      .map((user) => ({
+        id: user.id,
+        username: user.username,
+      })),
     'id',
   )
 }
