@@ -16,10 +16,21 @@
         "no": "Hello, {name}. It doesn't seem like you're eligible for the discount. If you were part of the beta and active on Discord, please message me on Discord and I'll take a look.",
         "yes": "Hello, {name}. Use these codes below to get your discount when subscribing to Acorn Pro."
       },
+      "hint": "To redeem the code, either open the link on your iPhone/iPad, or copy the code and enter it on the Redeem screen in Acorn: Settings → Pro → Redeem.",
       "message": {
         "limit": "Looks like we've given out all discount codes."
       },
       "title": "Claim your discount"
+    },
+    "code": {
+      "lifetime": {
+        "description": "$20 off",
+        "title": "Lifetime"
+      },
+      "yearly": {
+        "description": "First 2 months free",
+        "title": "Yearly"
+      }
     },
     "signIn": {
       "description": "Sign in with your Discord account and check if you're eligible for a discount for Acorn Pro.",

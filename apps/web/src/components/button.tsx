@@ -1,3 +1,4 @@
+import { SpinnerBallIcon } from '@phosphor-icons/react/dist/ssr'
 import { cn } from 'cn'
 import Link from 'next/link'
 import { type ReactNode } from 'react'
@@ -34,6 +35,10 @@ export function Button({
       type="button"
     >
       {children}
+
+      {loading ? (
+        <SpinnerBallIcon className="size-[1lh] animate-spin" weight="fill" />
+      ) : null}
     </Component>
   )
 }

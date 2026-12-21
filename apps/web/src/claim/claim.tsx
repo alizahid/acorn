@@ -51,6 +51,8 @@ export function Claim({ codes, profile, user }: Props) {
           {codes.map((code) => (
             <CodeCard code={code} key={code.code} />
           ))}
+
+          <p className="bg-accent-3 rounded-lg p-4 text-sm">{t('hint')}</p>
         </div>
       ) : (
         <Button
