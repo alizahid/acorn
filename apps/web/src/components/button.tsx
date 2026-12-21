@@ -1,18 +1,39 @@
+import { cn } from 'cn'
 import Link from 'next/link'
 import { type ReactNode } from 'react'
 
 type Props = {
   children: ReactNode
-  href: string
+  className?: string
+  disabled?: boolean
+  href?: string
+  loading?: boolean
+  onClick?: () => void
 }
 
-export function Button({ children, href }: Props) {
+export function Button({
+  children,
+  className,
+  disabled,
+  href,
+  loading,
+  onClick,
+}: Props) {
+  const Component = href ? Link : 'button'
+
   return (
-    <Link
-      className="bg-accent-a9 text-accent-contrast hover:bg-accent-a10 focus-visible:outline-accent-a7 flex items-center gap-2 rounded-lg px-3 py-2 font-medium outline-offset-2 focus-visible:outline-2"
-      href={href}
+    <Component
+      className={cn(
+        'bg-accent-a9 text-accent-contrast enabled:hover:bg-accent-a10 focus-visible:outline-accent-a7 flex cursor-pointer items-center justify-center gap-2 rounded-lg px-3 py-2 font-medium outline-offset-2 focus-visible:outline-2',
+        loading && 'cursor-progress',
+        className,
+      )}
+      disabled={disabled || loading}
+      href={href!}
+      onClick={onClick}
+      type="button"
     >
       {children}
-    </Link>
+    </Component>
   )
 }

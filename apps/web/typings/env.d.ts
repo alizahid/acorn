@@ -2,9 +2,10 @@
 declare namespace NodeJS {
   // biome-ignore lint/style/useConsistentTypeDefinitions: go away
   export interface ProcessEnv {
-    GIPHY_API_KEY: string
-    REDDIT_CLIENT_ID: string
-    REDDIT_CLIENT_SECRET: string
-    REDDIT_REDIRECT_URL: string
+    DATABASE_URL: string
+    DISCORD_BOT_TOKEN: string
+    DISCORD_CLIENT_SECRET: string
+    NEXT_PUBLIC_DISCORD_CLIENT_ID: string
+    NEXT_PUBLIC_WEB_URL: string
   }
 }

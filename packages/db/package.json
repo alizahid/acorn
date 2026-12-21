@@ -12,6 +12,7 @@
     "postinstall": "bun generate",
     "migrate": "env-cmd prisma migrate dev",
     "studio": "env-cmd prisma studio",
+    "test": "bun test",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -20,6 +21,7 @@
     "pg": "^8.23.1"
   },
   "devDependencies": {
+    "@types/bun": "^1.5.0",
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "prisma": "7",

@@ -136,11 +136,12 @@
         "@mdx-js/loader": "^3.1.1",
         "@next/mdx": "^16.5.3",
         "@phosphor-icons/react": "^2.1.10",
+        "cn": "^0.5.2",
         "next": "16.5.3",
         "next-intl": "^4.17.4",
         "react": "19.3.1",
         "react-dom": "19.3.1",
-        "tailwind-merge": "^3.7.3",
+        "zod": "^4.6.7",
       },
       "devDependencies": {
         "@radix-ui/colors": "^3.0.0",
@@ -163,6 +164,7 @@
         "pg": "^8.23.1",
       },
       "devDependencies": {
+        "@types/bun": "^1.5.0",
         "@types/node": "^26.6.12",
         "@types/pg": "^8.23.1",
         "prisma": "7",
@@ -1279,6 +1281,8 @@
 
     "clone": ["clone@1.0.4", "", {}, "sha512-JQHZ2QMW6l3aH/j6xCqQThY/9OH4D/9ls34cgkUBiEeocRTU04tHfKPBsUK1PqZCUQM7GiA0IIXJSuXHI64Kbg=="],
 
+    "cn": ["cn@0.5.2", "", { "bin": { "cn": "bin/cn.mjs" } }, "sha512-wm10E6iuJ37rALOw3D+3cfaXXZSLNMh2uxpQn3dNICqfJM59yXqgbA9/9Iiz155j5kYNLdK6WreNdW3NQtx3OQ=="],
+
     "collapse-white-space": ["collapse-white-space@2.1.0", "", {}, "sha512-loKTxY1zCOuG4j9f6EPnuyyYkf58RnhhWTvRoZEokgB+WbdXehfjFviyOVYkqzEWz1Q5kRiZdBYS5SwxbQYwzw=="],
 
     "color-convert": ["color-convert@2.0.1", "", { "dependencies": { "color-name": "~1.1.4" } }, "sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ=="],
@@ -2324,8 +2328,6 @@
     "svg2ttf": ["svg2ttf@6.1.0", "", { "dependencies": { "@xmldom/xmldom": "^0.9.10", "argparse": "^2.0.1", "cubic2quad": "^1.2.1", "lodash": "^4.17.10", "microbuffer": "^1.0.0", "svgpath": "^2.1.5" }, "bin": { "svg2ttf": "svg2ttf.js" } }, "sha512-EjxgcmhKcBpx/3fR1hPwVtJAbUc/ZsDpwOTF74SI3PbzCg4pDHnxVmoSuqgEqxVJGqqkSCI6+82cucpn2D5aOw=="],
 
     "svgpath": ["svgpath@2.7.2", "", {}, "sha512-Kco39JH2URPopW2sMRJLfD0aVW0RL+SJezgcomjfQk7OJD+0YJjG63yJ6TUyaX3PcKk92mlAlyuNwO5JN3/Z2g=="],
-
-    "tailwind-merge": ["tailwind-merge@3.7.3", "", {}, "sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ=="],
 
     "tailwindcss": ["tailwindcss@4.3.5", "", {}, "sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ=="],
 

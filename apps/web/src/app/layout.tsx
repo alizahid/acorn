@@ -1,10 +1,10 @@
 import '~/styles/main.css'
 
+import { cn } from 'cn'
 import { type Metadata } from 'next'
 import { NextIntlClientProvider } from 'next-intl'
 import { getLocale, getMessages, getTranslations } from 'next-intl/server'
 import { type ReactNode } from 'react'
-import { twMerge } from 'tailwind-merge'
 
 import { mono, sans } from '~/assets/fonts'
 
@@ -27,10 +27,7 @@ export default async function RootLayout({ children }: Props) {
   const messages = await getMessages()
 
   return (
-    <html
-      className={twMerge('dark', sans.variable, mono.variable)}
-      lang={locale}
-    >
+    <html className={cn('dark', sans.variable, mono.variable)} lang={locale}>
       <body>
         <NextIntlClientProvider messages={messages}>
           {children}

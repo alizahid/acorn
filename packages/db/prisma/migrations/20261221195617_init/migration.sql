@@ -10,8 +10,8 @@ CREATE TABLE "User" (
 -- CreateTable
 CREATE TABLE "Code" (
     "code" TEXT NOT NULL,
-    "userId" TEXT NOT NULL,
     "kind" TEXT NOT NULL,
+    "userId" TEXT,
     "claimedAt" TIMESTAMP(3),
 
     CONSTRAINT "Code_pkey" PRIMARY KEY ("code")
@@ -24,4 +24,4 @@ CREATE UNIQUE INDEX "Code_code_key" ON "Code"("code");
 CREATE UNIQUE INDEX "Code_userId_kind_key" ON "Code"("userId", "kind");
 
 -- AddForeignKey
-ALTER TABLE "Code" ADD CONSTRAINT "Code_userId_fkey" FOREIGN KEY ("userId") REFERENCES "User"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+ALTER TABLE "Code" ADD CONSTRAINT "Code_userId_fkey" FOREIGN KEY ("userId") REFERENCES "User"("id") ON DELETE SET NULL ON UPDATE CASCADE;

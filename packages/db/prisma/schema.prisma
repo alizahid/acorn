@@ -17,11 +17,10 @@ model User {
 
 model Code {
   code String @id @unique
+  kind String
 
-  user   User   @relation(fields: [userId], references: [id])
-  userId String
-
-  kind      String
+  user      User?     @relation(fields: [userId], references: [id])
+  userId    String?
   claimedAt DateTime?
 
   @@unique([userId, kind])

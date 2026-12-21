@@ -1,4 +1,4 @@
-import { twMerge } from 'tailwind-merge'
+import { cn } from 'cn'
 
 type Props = {
   className?: string
@@ -6,7 +6,7 @@ type Props = {
 
 export function Logo({ className }: Props) {
   return (
-    <svg className={twMerge('size-16', className)} viewBox="0 0 100 100">
+    <svg className={cn('size-16', className)} viewBox="0 0 100 100">
       <title>Acorn</title>
 
       <path

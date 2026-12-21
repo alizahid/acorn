@@ -9,6 +9,24 @@
       "unknownError": "Something went wrong"
     }
   },
+  "claim": {
+    "claim": {
+      "description": {
+        "empty": "Hello, {name}. Click the button below to claim your discount codes.",
+        "no": "Hello, {name}. It doesn't seem like you're eligible for the discount. If you were part of the beta and active on Discord, please message me on Discord and I'll take a look.",
+        "yes": "Hello, {name}. Use these codes below to get your discount when subscribing to Acorn Pro."
+      },
+      "message": {
+        "limit": "Looks like we've given out all discount codes."
+      },
+      "title": "Claim your discount"
+    },
+    "signIn": {
+      "description": "Sign in with your Discord account and check if you're eligible for a discount for Acorn Pro.",
+      "label": "Sign in with Discord",
+      "title": "Claim your discount"
+    }
+  },
   "page": {
     "faq": {
       "header": "FAQ",
