@@ -8,7 +8,7 @@
   },
   "scripts": {
     "deploy": "env-cmd prisma migrate deploy",
-    "generate": "env-cmd prisma generate",
+    "generate": "env-cmd --silent prisma generate",
     "postinstall": "bun generate",
     "migrate": "env-cmd prisma migrate dev",
     "studio": "env-cmd prisma studio",
