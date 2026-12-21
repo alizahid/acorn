@@ -1,0 +1,28 @@
+{
+  "name": "@acorn/db",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "deploy": "env-cmd prisma migrate deploy",
+    "generate": "env-cmd prisma generate",
+    "postinstall": "bun generate",
+    "migrate": "env-cmd prisma migrate dev",
+    "studio": "env-cmd prisma studio",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "7",
+    "@prisma/client": "7",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "prisma": "7",
+    "typescript": "^6.0.3"
+  }
+}
