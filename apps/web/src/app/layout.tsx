@@ -1,5 +1,6 @@
 import '~/styles/main.css'
 
+import { Analytics } from '@vercel/analytics/next'
 import { cn } from 'cn'
 import { type Metadata } from 'next'
 import { NextIntlClientProvider } from 'next-intl'
@@ -32,6 +33,8 @@ export default async function RootLayout({ children }: Props) {
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>
+
+        <Analytics />
       </body>
     </html>
   )
